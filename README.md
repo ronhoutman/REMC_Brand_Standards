@@ -1,0 +1,1 @@
+This Brand Style Guide provides guidance and tools to communicate the REMC Association’s role in providing free resources to educators and administrators throughout Michigan. It serves as the home base for a variety of projects and sub-brands made accessible through remc.org.
